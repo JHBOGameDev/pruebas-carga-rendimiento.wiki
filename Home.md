@@ -44,11 +44,13 @@ identificar cuellos de botella y proponer mejoras técnicas basadas en evidencia
 
 ## Páginas del Wiki
 
-1. [[Tipos-de-Pruebas|Tipos de Pruebas]]
-2. [[Modelos-de-Carga|Modelos de Carga]]
-3. [[Plan-de-Pruebas-y-SLO|Plan de Pruebas y SLO]]
-4. [[Ejecucion|Ejecución]]
-5. [[Resultados|Resultados]]
-6. [[Comparacion-de-Escenarios|Comparación de Escenarios]]
-7. [[Defectos|Defectos]]
-8. [[Reflexion-Tecnica|Reflexión Técnica]]
+## Páginas del Wiki
+
+1. [Tipos de Pruebas](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Tipos%E2%80%90de%E2%80%90Pruebas)
+2. [Modelos de Carga](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Modelos%E2%80%90de%E2%80%90Carga)
+3. [Plan de Pruebas y SLO](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Plan%E2%80%90de%E2%80%90Pruebas%E2%80%90y%E2%80%90SLO)
+4. [Ejecución](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Ejecucion)
+5. [Resultados](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Resultados)
+6. [Comparación de Escenarios](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Comparacion%E2%80%90de%E2%80%90Escenarios)
+7. [Defectos](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Defectos)
+8. [Reflexión Técnica](https://github.com/JHBOGameDev/pruebas-carga-rendimiento/wiki/Reflexion%E2%80%90Tecnica)
