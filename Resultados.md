@@ -11,6 +11,8 @@
 | Max latencia | 377 ms | — | — |
 | DUPLICATED rate | 44.4% | — | ⚠️ Defecto |
 
+<img width="494" height="44" alt="image" src="https://github.com/user-attachments/assets/f8eab5bb-92b5-4eb8-9a3d-3c770307260b" />
+
 ---
 
 ## Load — 0→200 VUs, 14 minutos
@@ -23,6 +25,8 @@
 | Iteraciones | 5,317,392 | — | — |
 | Max latencia | 1,949 ms | — | ⚠️ |
 | DUPLICATED rate | 31.7% | — | ⚠️ Defecto |
+
+<img width="651" height="51" alt="image" src="https://github.com/user-attachments/assets/c3f28f81-bd0f-4401-9c75-742174f9cc1d" />
 
 ---
 
@@ -37,6 +41,8 @@
 | Max latencia | 1,784 ms | — | ⚠️ |
 | DUPLICATED rate | 19.4% | — | ⚠️ Defecto |
 
+<img width="635" height="44" alt="image" src="https://github.com/user-attachments/assets/8df0a452-30bf-476f-befa-73e033e48f41" />
+
 ---
 
 ## Spike — 50→300→50 VUs, 4 minutos
@@ -49,6 +55,8 @@
 | Iteraciones | 1,557,738 | — | — |
 | Max latencia | 654 ms | — | — |
 | DUPLICATED rate | 54% | — | ⚠️ Defecto |
+
+<img width="621" height="48" alt="image" src="https://github.com/user-attachments/assets/43df5ca6-32d3-4d5f-a178-9c33f28197fc" />
 
 ---
 
