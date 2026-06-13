@@ -41,7 +41,7 @@
 | Max latencia | 1,784 ms | — | ⚠️ |
 | DUPLICATED rate | 19.4% | — | ⚠️ Defecto |
 
-<img width="635" height="44" alt="image" src="https://github.com/user-attachments/assets/8df0a452-30bf-476f-befa-73e033e48f41" />
+<img width="651" height="51" alt="image" src="https://github.com/user-attachments/assets/c3f28f81-bd0f-4401-9c75-742174f9cc1d" />
 
 ---
 
@@ -56,7 +56,7 @@
 | Max latencia | 654 ms | — | — |
 | DUPLICATED rate | 54% | — | ⚠️ Defecto |
 
-<img width="651" height="51" alt="image" src="https://github.com/user-attachments/assets/c3f28f81-bd0f-4401-9c75-742174f9cc1d" />
+<img width="635" height="44" alt="image" src="https://github.com/user-attachments/assets/8df0a452-30bf-476f-befa-73e033e48f41" />
 
 ---
 
