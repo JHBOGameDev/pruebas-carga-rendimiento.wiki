@@ -1,15 +1,4 @@
 # Modelos de Carga
-
-## Conceptos fundamentales
-
-### Usuarios Virtuales (VUs)
-Representan usuarios concurrentes que ejecutan el script simultáneamente.
-Cada VU ejecuta iteraciones en un loop continuo durante la duración del test.
-
-### Req/s (RPS — Requests per Second)
-Mide cuántas peticiones por segundo procesa el sistema.
-Útil para APIs donde la tasa de llegada es más relevante que los usuarios concurrentes.
-
 ---
 
 ## Modelo Closed vs Open
